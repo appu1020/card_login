@@ -1,83 +1,122 @@
-*{
+
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-
-body{
-    background: linear-gradient(to right,black 0%,black 30%,white 0%,white 70%);
-    height: 100vh;
+body {
+    min-height: 100vh;
+    overflow-x: hidden;
+    background: linear-gradient(
+        to right,
+        black 0%,
+        black 35%,
+        white 35%,
+        white 100%
+    );
 }
 
-
-.container{
+.container {
     display: flex;
-    position: relative;
     flex-direction: row;
+    width: 100%;
+    min-height: 100vh;
 }
 
+/* LEFT SIDE - CARD IMAGES */
 
-.atm1{
-    align-items: center;
-    margin-top: 150px;
-    margin-left: 120px;
-    width: 550px;
-    height: 280px;
-    background: transparent;
-    border-radius: 30px;
-
-}
-.atm2{
-    position: relative;
-    margin-top: 50px;
-    margin-left: 300px;
-    width: 550px;
-    height: 280px;
-    background-color: transparent;
-    border-radius: 25px;
-    box-shadow: inset;
-
-}
-
-
-    
-
-
-.container2{
+.img {
+    width: 35%;
+    min-height: 100vh;
     display: flex;
-    position: absolute;
-    margin-left: 1100px;
-    margin-bottom: 500px;;
-    gap: 12px;
-    margin-top: 300px;
     flex-direction: column;
-    width: 500px;
-    height: 500px;
-    background-color: transparent;
-    border-radius: 30px;
-
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 30px 10px;
 }
 
-.container2 input{
+.atm1,
+.atm2 {
+    width: 85%;
+    max-width: 450px;
+    height: auto;
+    display: block;
+    border-radius: 25px;
+}
 
+/* RIGHT SIDE - FORM */
+
+.container2 {
+    width: 65%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 40px clamp(25px, 10vw, 150px);
+    gap: 12px;
+    background-color: transparent;
+}
+
+.container2 label {
+    font-size: 20px;
+    font-family: 'Franklin Gothic Medium',
+        'Arial Narrow', Arial, sans-serif;
+}
+
+.container2 input {
     width: 100%;
     height: 45px;
     padding: 10px;
     font-size: 15px;
     border-radius: 10px;
+    border: 1px solid #aaa;
 }
 
-.container2 label{
-
-    font-size: 25px;
-    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-}
-
-.container2 button{
+.container2 button {
     height: 50px;
-    width: auto;
+    width: 100%;
     font-size: 20px;
     background-color: black;
     color: aliceblue;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* TABLET AND MOBILE */
+
+@media (max-width: 768px) {
+
+    body {
+        background: white;
+    }
+
+    .container {
+        flex-direction: column;
+    }
+
+    .img {
+        width: 100%;
+        min-height: auto;
+        background-color: black;
+        padding: 30px 15px;
+    }
+
+    .atm1,
+    .atm2 {
+        width: 80%;
+        max-width: 400px;
+    }
+
+    .container2 {
+        width: 100%;
+        min-height: auto;
+        padding: 40px 25px;
+    }
+
+    .container2 label {
+        font-size: 17px;
+    }
 }
