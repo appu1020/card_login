@@ -13,7 +13,6 @@ body{
 
 .container{
     display: flex;
-    position: relative;
     flex-direction: row;
 }
 
@@ -46,10 +45,10 @@ body{
 
 .container2{
     display: flex;
-    position: absolute;
-    margin-left: 1100px;
+    margin-left: auto;
     margin-bottom: 500px;;
     gap: 12px;
+    margin-right: auto;
     margin-top: 300px;
     flex-direction: column;
     width: 500px;
