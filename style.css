@@ -18,7 +18,7 @@ body{
 
 
 .atm1{
-    align-items: center;
+    
     margin-top: 150px;
     margin-left: 120px;
     width: 550px;
@@ -28,7 +28,7 @@ body{
 
 }
 .atm2{
-    position: relative;
+
     margin-top: 50px;
     margin-left: 300px;
     width: 550px;
